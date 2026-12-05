@@ -6,7 +6,7 @@ Este repositorio es mi copia de pruebas. Tiene el código del equipo conectado a
 
 ## Mi parte
 
-- Construí con IA (vibe coding) todo el lado de quien emite: contactos, aviso, encender y apagar, e inicio.
+- Construí con IA (vibe coding) todo el lado del emisor: contactos, aviso, encender y apagar, e inicio.
 - 12 pull requests mezclados en el repositorio del equipo: [CUXUI/practica-Dead-Mans-Switch-mvp](https://github.com/CUXUI/practica-Dead-Mans-Switch-mvp) (el #4 y del #12 al #22).
 
 ## Cómo funciona
